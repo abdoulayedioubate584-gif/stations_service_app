@@ -1,0 +1,52 @@
+name: stations_service_app
+description: Une application pour localiser les stations-service en Guinée avec état des stocks en temps réel.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase (Cœur de l'application pour le temps réel)
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.3.1
+
+  # Cartographie : Passage à Google Maps pour une meilleure précision en Guinée
+  # et éviter les erreurs d'itinéraires.
+  google_maps_flutter: ^2.10.0
+
+  # Si tu souhaites garder OpenStreetMap en secours, garde ces deux là :
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Géolocalisation (Ma position)
+  geolocator: ^13.0.2
+
+  # Utils (Navigation vers Google Maps externe et stockage local)
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.3.2
+
+  # Sélection d'image (photo de profil)
+  image_picker: ^1.1.2
+
+  # State management (Riverpod - Indispensable pour tes providers)
+  flutter_riverpod: ^2.6.1
+
+  # UI & Design
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # N'oublie pas d'ajouter tes assets ici si tu crées un Splash Screen (Logo)
+  # assets:
+  #   - assets/images/logo_station.png
